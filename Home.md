@@ -7,4 +7,4 @@ Sovelluksen avulla erilaiset yleisötapahtumat (pääasiallisena kohderyhmänä 
 Asiakas voi tarkastella tarjolla olevia lipputyyppejä ja konepaikkoja, varata haluamansa (konepaikat joko graafisesta konepaikkakartasta tai vähemmän visuaalisella tavalla) liput, tämän jälkeen täyttää yhteystietonsa eli suorittaa rekisteröinti ja maksaa tilauksensa (maksaminen tapahtuu todnäk. simuloidusti). Tilauksen onnistuttua asiakkaan sähköpostiin lähetetään lippujen sisältämät varauskoodit (joko numeerisessa ja/tai viivakoodimuodossa) sekä generoitu salasana, jolla asiakas voi myöhemmin kirjautua järjestelmäään ja tarkastella tilauksiaan. Omia henkilötietoja voi muuttaa (rajoitetusti) ja salasana voidaan vaihtaa.
 
 ## Datamalli
-TBA
+![Datamalli](https://raw.githubusercontent.com/avrj/eventTicketing/master/doc/data_model.png)
