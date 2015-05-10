@@ -9,3 +9,7 @@
 | 17.04.2015 | 8h | Asiakas: tilauksen tekeminen ja tilauksen merkkaaminen maksetuksi |
 | 18.04.2015 | 12h | Asiakas: Tilausten tarkastelu, henkilötietojen muuttaminen ja salasanan vaihtaminen; Admin: Lippujen, konepaikkojen, asiakkaiden, lipputyyppien ja admin-käyttäjien lisääminen
 | 20.04.2015 | 6h | Tehty testejä malleille ja kontrollereille
+| | | 
+| | |
+| | |
+| 10.05.2015 | 8h | Projektin viimeistely
