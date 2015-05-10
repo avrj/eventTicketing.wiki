@@ -8,3 +8,11 @@ Asiakas voi tarkastella tarjolla olevia lipputyyppejä ja konepaikkoja, varata h
 
 ## Datamalli
 ![Datamalli](https://raw.githubusercontent.com/avrj/eventTicketing/master/doc/data_model.png)
+
+## Testaus
+- Mallit on testattu validoinnnin osalta.
+
+- Kontrollereiden toiminta on testattu melko kattavasti lukuun ottamatta paria kontrolleria. Kontrollereiden metodien testauksen toteutus:
+ - Vastaavatko reitit oikealla http-statuskoodilla
+ - Renderöidäänkö oikeat näkymät listaussivuilla
+ - Onnistuuko datan lisäys/muokkaus/poisto oikeilla ja väärillä arvoilla
